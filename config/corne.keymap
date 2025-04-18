@@ -8,6 +8,11 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/bt.h>
 
+// Configure the soft-off hold-time to require pressing for 2 seconds
+&soft_off {
+    hold-time-ms = <2000>;
+};
+
 / {
         // Combo keys defined here
         combos {
@@ -34,17 +39,13 @@
 
         // Conditional layers (generalised tri-layers) defined here
         conditional_layers {
-            compatible = "zmk, conditional-layers";
+            compatible = "zmk,conditional-layers";
             tri_layer {
                 if-layers = <1 2>;
                 then-layer = <3>;
             };
         };
 
-        // Configure the soft-off hold-time to require pressing for 2 seconds
-        &soft_off {
-            hold-time-ms = <2000>;
-        };
         
         // Keymap defined here
         keymap {
