@@ -72,7 +72,7 @@
 //                | GUI | LWR/TAB | SPC |   | ENT | RSE/DEL  | BSPC |
                         bindings = <
    &kp ESC   &kp Q &kp W &kp F &kp P &kp B   &kp J &kp L  &kp U     &kp Y   &kp SEMI &kp PSCRN
-   &kp LCTRL &kp A &kp S &kp D &kp F &kp G   &kp M &kp N  &kp E     &kp I   &kp O    &kp RCTRL
+   &kp LCTRL &kp A &kp R &kp S &kp T &kp G   &kp M &kp N  &kp E     &kp I   &kp O    &kp RCTRL
    &kp LSHFT &kp Z &kp X &kp C &kp D &kp V   &kp K &kp H  &kp COMMA &kp DOT &kp FSLH &kp RSHFT
               &kp LGUI &lt 2 TAB &kp SPACE   &kp RET &lt 3 DEL &kp BSPC
                         >;
