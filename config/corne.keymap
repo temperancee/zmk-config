@@ -118,7 +118,7 @@
 // |     | BT0 | BT1 | BT2 | BT3 | BT4 |   |     |     |     |     |     |      |
 //                   | GUI |     | SPC |   | ENT |     |     |
                         bindings = <
-   &soft_off &bt BT_CLR   &none        &none        &none        &none           &tog 1   &none        &none        &none      &none  &trans
+   &soft_off &bt BT_CLR   &none        &none        &none        &none           &tog 1   &tog 6        &none        &none      &none  &trans
    &trans    &kp C_REPEAT &kp C_PREV   &kp C_PP     &kp C_NEXT   &kp C_FF        &none    &kp C_VOL_DN &kp C_VOL_UP &kp C_MUTE &none  &trans
    &trans    &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4    &none    &none        &none        &none      &none  &trans
                             &kp LGUI     &trans       &kp SPACE      &kp RET  &trans   &trans
@@ -136,6 +136,19 @@
    &trans    &none    &none    &none    &none    &none        &mmv MOVE_LEFT    &mmv MOVE_DOWN &mmv MOVE_UP  &mmv MOVE_RIGHT  &none  &trans
    &trans    &none    &none    &none    &none    &none        &none             &msc SCRL_DOWN &msc SCRL_UP  &none            &none  &trans
                                &none    &trans   &trans       &trans   &trans   &trans
+                        >;
+                };
+                gaming_layer {
+// -----------------------------------------------------------------------------------------
+// |  ESC |  Q  |  W  |  E  |  R  |  T  |   |  Y  |  U   |  I  |  O  |  P  | PRNT |
+// | CTRL |  A  |  S  |  D  |  F  |  G  |   |  H  |  J   |  K  |  L  |  ;  | TAB  |
+// | SHFT |  Z  |  X  |  C  |  V  |  B  |   |  N  |  M   |  ,  |  .  |  /  | LALT |
+//                | GUI | LWR/TAB | SPC |   | ENT | RSE/DEL  | BSPC |
+                        bindings = <
+   &kp ESC   &kp Q &kp W &kp E &kp R &kp T   &kp Y &kp U  &kp I     &kp O   &kp P    &kp PSCRN
+   &kp LCTRL &kp A &kp S &kp D &kp F &kp G   &kp H &kp J  &kp K     &kp L   &kp SEMI &kp TAB
+   &kp LSHFT &kp Z &kp X &kp C &kp V &kp B   &kp N &kp M  &kp COMMA &kp DOT &kp FSLH &kp LALT
+              &kp LGUI &lt 2 TAB &kp SPACE   &kp RET &lt 3 DEL &kp BSPC
                         >;
                 };
         };
